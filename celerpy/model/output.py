@@ -49,9 +49,6 @@ class OrangeScalars(_Model):
     num_univ_levels: NonNegativeInt
     "Maximum universe nesting depth"
 
-    max_faces: NonNegativeInt
-    "Maximum number of faces intersecting a surface"
-
     max_intersections: NonNegativeInt
     "Maximum number of surface intersections along a ray"
 
